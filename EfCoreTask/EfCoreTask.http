@@ -1,0 +1,6 @@
+@EfCoreTask_HostAddress = http://localhost:5267
+
+GET {{EfCoreTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
